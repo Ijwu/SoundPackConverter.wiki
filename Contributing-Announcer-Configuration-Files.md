@@ -1,7 +1,7 @@
 #Using the Config Editor
 The config editor is a small GUI application made to ease the editing of announcer pack mapping configuration files. The configuration files are stored in JSON format. They can be edited anyway you see fit, however the config editor is provided for convenience's sake.
 
-[Gui pic here]
+![gui_image](Media/config_editor_gui.png)
 
 The tree listing in the leftmost pane of the GUI shows all of the game cues. They have been categorized to make it easier to find specific sound cues. The leaf nodes (the nodes furthest into the tree which do not have children) are the actual sound cues. You may add file names to these cues and the files will be associated with them. A cue must be selected for you to associate files with it.
 
