@@ -1,1 +1,2 @@
-Welcome to the SoundPackConverter wiki!
+#Contributing
+This project is open to new contributors. Feel free to read up on how to [contribute](https://github.com/Ijwu/SoundPackConverter/wiki/Contributing). I'm open to any questions or contributions. They may be posted as issues in the issue tracker and I'll get to them as soon as I see them.
